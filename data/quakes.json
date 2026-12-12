@@ -1,16 +1,16 @@
 {
  "meta": {
-  "fetched_at_utc": "2026-12-11T19:46:57+00:00",
-  "range_start_utc": "2026-11-11T19:46:57+00:00",
-  "range_end_utc": "2026-12-11T19:46:57+00:00",
+  "fetched_at_utc": "2026-12-12T18:28:52+00:00",
+  "range_start_utc": "2026-11-12T18:28:52+00:00",
+  "range_end_utc": "2026-12-12T18:28:52+00:00",
   "min_magnitude": 4.0,
   "source_is_local_test_file": false
  },
  "summary": {
-  "total_4_and_above": 939,
+  "total_4_and_above": 938,
   "buckets": {
-   "4.0-4.9": 776,
-   "5.0-5.9": 151,
+   "4.0-4.9": 772,
+   "5.0-5.9": 154,
    "6.0-6.9": 11,
    "7.0 ומעלה": 1
   },
@@ -25,6 +25,168 @@
   }
  },
  "events": [
+  {
+   "time": 1797089722180,
+   "mag": 4.9,
+   "place": "196 km NNW of Houma, Tonga",
+   "area": "Tonga",
+   "lat": -19.6296,
+   "lon": -176.2355,
+   "depth": 272.081
+  },
+  {
+   "time": 1797085785822,
+   "mag": 4.2,
+   "place": "132 km ESE of McCarthy, Alaska",
+   "area": "Alaska",
+   "lat": 61.1471,
+   "lon": -140.5278,
+   "depth": 5
+  },
+  {
+   "time": 1797084155758,
+   "mag": 4.8,
+   "place": "Reykjanes Ridge",
+   "area": "Reykjanes Ridge",
+   "lat": 58.9085,
+   "lon": -31.2237,
+   "depth": 10
+  },
+  {
+   "time": 1797083060909,
+   "mag": 4.8,
+   "place": "Reykjanes Ridge",
+   "area": "Reykjanes Ridge",
+   "lat": 58.8612,
+   "lon": -30.8914,
+   "depth": 10
+  },
+  {
+   "time": 1797080949689,
+   "mag": 5.1,
+   "place": "Reykjanes Ridge",
+   "area": "Reykjanes Ridge",
+   "lat": 58.9597,
+   "lon": -30.9467,
+   "depth": 10
+  },
+  {
+   "time": 1797074440920,
+   "mag": 5.4,
+   "place": "199 km NW of Tobelo, Indonesia",
+   "area": "Indonesia",
+   "lat": 2.803,
+   "lon": 126.5693,
+   "depth": 51.345
+  },
+  {
+   "time": 1797074240823,
+   "mag": 5.2,
+   "place": "129 km ENE of Mocímboa, Mozambique",
+   "area": "Mozambique",
+   "lat": -10.8544,
+   "lon": 41.4425,
+   "depth": 10
+  },
+  {
+   "time": 1797068226262,
+   "mag": 4.4,
+   "place": "90 km W of San Antonio de los Cobres, Argentina",
+   "area": "Argentina",
+   "lat": -24.3403,
+   "lon": -67.1992,
+   "depth": 172.133
+  },
+  {
+   "time": 1797067667617,
+   "mag": 4.9,
+   "place": "12 km ESE of Bukid, Philippines",
+   "area": "Philippines",
+   "lat": 5.5154,
+   "lon": 125.4989,
+   "depth": 207.319
+  },
+  {
+   "time": 1797063456287,
+   "mag": 4.6,
+   "place": "179 km NW of Tobelo, Indonesia",
+   "area": "Indonesia",
+   "lat": 2.7082,
+   "lon": 126.7187,
+   "depth": 46.577
+  },
+  {
+   "time": 1797062360916,
+   "mag": 4.8,
+   "place": "29 km SW of San Luqueño, Mexico",
+   "area": "Mexico",
+   "lat": 15.835,
+   "lon": -94.057,
+   "depth": 81.949
+  },
+  {
+   "time": 1797058884758,
+   "mag": 4.7,
+   "place": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+   "area": "Azerbaijan",
+   "lat": 39.5336,
+   "lon": 49.3624,
+   "depth": 38.476
+  },
+  {
+   "time": 1797045935187,
+   "mag": 4.6,
+   "place": "247 km SSW of Cilacap, Indonesia",
+   "area": "Indonesia",
+   "lat": -9.706,
+   "lon": 107.9608,
+   "depth": 10
+  },
+  {
+   "time": 1797040997396,
+   "mag": 4.3,
+   "place": "96 km WSW of San Antonio de los Cobres, Argentina",
+   "area": "Argentina",
+   "lat": -24.477,
+   "lon": -67.2237,
+   "depth": 184.734
+  },
+  {
+   "time": 1797038431651,
+   "mag": 5.0,
+   "place": "178 km NW of Tobelo, Indonesia",
+   "area": "Indonesia",
+   "lat": 2.7403,
+   "lon": 126.7571,
+   "depth": 35
+  },
+  {
+   "time": 1797034457736,
+   "mag": 4.1,
+   "place": "36 km W of Adak, Alaska",
+   "area": "Alaska",
+   "lat": 51.871,
+   "lon": -177.1658,
+   "depth": 5
+  },
+  {
+   "time": 1797018277487,
+   "mag": 4.1,
+   "place": "289 km ESE of Attu Station, Alaska",
+   "area": "Alaska",
+   "lat": 51.642,
+   "lon": 176.9357,
+   "depth": 52.376
+  },
+  {
+   "time": 1797016497393,
+   "mag": 4.4,
+   "place": "74 km NNE of Maketu, New Zealand",
+   "area": "New Zealand",
+   "lat": -37.1473,
+   "lon": 176.7889,
+   "depth": 229.032
+  },
   {
    "time": 1797015734164,
    "mag": 4.7,
@@ -42,6 +204,15 @@
    "lat": 4.3731,
    "lon": 125.8271,
    "depth": 88.826
+  },
+  {
+   "time": 1797004962973,
+   "mag": 4.0,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "area": "Alaska",
+   "lat": 51.588,
+   "lon": 177.198,
+   "depth": 13.3
   },
   {
    "time": 1797004409259,
@@ -1090,37 +1261,46 @@
   {
    "time": 1796546548447,
    "mag": 4.2,
-   "place": "21 km ENE of La Playa, Mexico",
+   "place": "20 km ENE of La Playa, Mexico",
    "area": "Mexico",
-   "lat": 23.1023,
-   "lon": -109.4659,
+   "lat": 23.102,
+   "lon": -109.47,
    "depth": 10
   },
   {
-   "time": 1796541349423,
+   "time": 1796541348672,
    "mag": 4.5,
-   "place": "101 km N of Baukau, Timor Leste",
+   "place": "98 km N of Baukau, Timor Leste",
    "area": "Timor Leste",
-   "lat": -7.5563,
-   "lon": 126.4171,
-   "depth": 13.904
+   "lat": -7.5879,
+   "lon": 126.3714,
+   "depth": 10.147
   },
   {
-   "time": 1796536999431,
+   "time": 1796537651160,
+   "mag": 4.4,
+   "place": "south of the Fiji Islands",
+   "area": "south of the Fiji Islands",
+   "lat": -24.6987,
+   "lon": 179.7873,
+   "depth": 522.808
+  },
+  {
+   "time": 1796536998401,
    "mag": 5.6,
-   "place": "108 km NNE of Bangkalan, Indonesia",
+   "place": "112 km NNE of Bangkalan, Indonesia",
    "area": "Indonesia",
-   "lat": -6.1264,
-   "lon": 113.084,
-   "depth": 588.668
+   "lat": -6.0846,
+   "lon": 113.0772,
+   "depth": 574.443
   },
   {
-   "time": 1796535195142,
-   "mag": 4.1,
-   "place": "285 km ESE of Attu Station, Alaska",
+   "time": 1796535195253,
+   "mag": 4.2,
+   "place": "292 km ESE of Attu Station, Alaska",
    "area": "Alaska",
-   "lat": 51.6635,
-   "lon": 176.9008,
+   "lat": 51.6079,
+   "lon": 176.9547,
    "depth": 10
   },
   {
@@ -1259,40 +1439,67 @@
    "depth": 10
   },
   {
-   "time": 1796474815631,
+   "time": 1796474815685,
    "mag": 4.6,
    "place": "55 km NNE of Tocopilla, Chile",
    "area": "Chile",
-   "lat": -21.605,
-   "lon": -70.0729,
-   "depth": 69.558
+   "lat": -21.6024,
+   "lon": -70.0635,
+   "depth": 76.261
   },
   {
-   "time": 1796467251235,
+   "time": 1796474622693,
+   "mag": 4.2,
+   "place": "D'Entrecasteaux Islands region",
+   "area": "D'Entrecasteaux Islands",
+   "lat": -10.018,
+   "lon": 154.21,
+   "depth": 10
+  },
+  {
+   "time": 1796467251060,
    "mag": 4.7,
-   "place": "40 km SSE of San Mateo del Mar, Mexico",
+   "place": "35 km SSE of San Mateo del Mar, Mexico",
    "area": "Mexico",
-   "lat": 15.863,
-   "lon": -94.8575,
-   "depth": 50.215
+   "lat": 15.8995,
+   "lon": -94.8877,
+   "depth": 50.527
   },
   {
-   "time": 1796462260229,
+   "time": 1796466220873,
+   "mag": 4.6,
+   "place": "South Sandwich Islands region",
+   "area": "South Sandwich Islands",
+   "lat": -59.3787,
+   "lon": -24.5172,
+   "depth": 10
+  },
+  {
+   "time": 1796462258563,
    "mag": 4.7,
    "place": "South Sandwich Islands region",
    "area": "South Sandwich Islands",
-   "lat": -58.0161,
-   "lon": -26.1258,
-   "depth": 116.002
+   "lat": -58.0236,
+   "lon": -25.8486,
+   "depth": 106.764
   },
   {
-   "time": 1796461924372,
+   "time": 1796461924082,
    "mag": 4.5,
-   "place": "23 km W of Palora, Ecuador",
+   "place": "18 km W of Palora, Ecuador",
    "area": "Ecuador",
-   "lat": -1.7153,
-   "lon": -78.172,
-   "depth": 151.378
+   "lat": -1.7296,
+   "lon": -78.1291,
+   "depth": 150.264
+  },
+  {
+   "time": 1796461406855,
+   "mag": 4.5,
+   "place": "6 km SE of Pondaguitan, Philippines",
+   "area": "Philippines",
+   "lat": 6.3273,
+   "lon": 126.2271,
+   "depth": 70.06
   },
   {
    "time": 1796457974448,
@@ -2780,6 +2987,15 @@
    "depth": 10
   },
   {
+   "time": 1796035708566,
+   "mag": 4.4,
+   "place": "275 km ESE of Attu Station, Alaska",
+   "area": "Alaska",
+   "lat": 51.8207,
+   "lon": 176.8643,
+   "depth": 10
+  },
+  {
    "time": 1796035675345,
    "mag": 4.6,
    "place": "238 km ESE of Attu Station, Alaska",
@@ -2823,6 +3039,15 @@
    "lat": -19.0523,
    "lon": 169.5922,
    "depth": 294.788
+  },
+  {
+   "time": 1796033457636,
+   "mag": 4.1,
+   "place": "114 km S of Koróni, Greece",
+   "area": "Greece",
+   "lat": 35.7829,
+   "lon": 21.734,
+   "depth": 46.772
   },
   {
    "time": 1796031665846,
@@ -3347,6 +3572,15 @@
    "depth": 10
   },
   {
+   "time": 1796006981783,
+   "mag": 4.7,
+   "place": "186 km NW of Tobelo, Indonesia",
+   "area": "Indonesia",
+   "lat": 2.728,
+   "lon": 126.6583,
+   "depth": 49.076
+  },
+  {
    "time": 1796006910339,
    "mag": 5.1,
    "place": "78 km NNW of Thang, India",
@@ -3444,6 +3678,15 @@
    "lat": -6.6464,
    "lon": 125.5423,
    "depth": 534.174
+  },
+  {
+   "time": 1795950163477,
+   "mag": 4.3,
+   "place": "98 km W of Kirakira, Solomon Islands",
+   "area": "Solomon Islands",
+   "lat": -10.4716,
+   "lon": 161.0254,
+   "depth": 51.513
   },
   {
    "time": 1795941497226,
@@ -3554,22 +3797,40 @@
    "depth": 10
   },
   {
-   "time": 1795915850463,
-   "mag": 5.4,
-   "place": "170 km NW of Tobelo, Indonesia",
+   "time": 1795916466544,
+   "mag": 4.1,
+   "place": "121 km SW of Abepura, Indonesia",
    "area": "Indonesia",
-   "lat": 2.734,
-   "lon": 126.851,
+   "lat": -3.3006,
+   "lon": 139.7922,
+   "depth": 97.368
+  },
+  {
+   "time": 1795915850489,
+   "mag": 5.4,
+   "place": "183 km NW of Tobelo, Indonesia",
+   "area": "Indonesia",
+   "lat": 2.784,
+   "lon": 126.7372,
    "depth": 35
   },
   {
-   "time": 1795914260606,
+   "time": 1795914261332,
    "mag": 4.5,
-   "place": "164 km NW of Tobelo, Indonesia",
+   "place": "152 km NW of Tobelo, Indonesia",
    "area": "Indonesia",
-   "lat": 2.8097,
-   "lon": 126.9891,
+   "lat": 2.6512,
+   "lon": 126.9886,
    "depth": 35
+  },
+  {
+   "time": 1795912821371,
+   "mag": 4.3,
+   "place": "291 km ESE of Vao, New Caledonia",
+   "area": "New Caledonia",
+   "lat": -23.2348,
+   "lon": 170.2695,
+   "depth": 10
   },
   {
    "time": 1795912045579,
@@ -3833,31 +4094,40 @@
    "depth": 39.5
   },
   {
-   "time": 1795835308526,
+   "time": 1795835308398,
    "mag": 4.2,
-   "place": "216 km NNW of Kuril’sk, Russia",
+   "place": "225 km NNW of Kuril’sk, Russia",
    "area": "Russia",
-   "lat": 47.0585,
-   "lon": 146.9156,
-   "depth": 357.811
+   "lat": 47.0665,
+   "lon": 146.6589,
+   "depth": 358.888
   },
   {
-   "time": 1795834535595,
+   "time": 1795834535518,
    "mag": 4.6,
-   "place": "26 km NNW of Cuya, Chile",
+   "place": "27 km NNW of Cuya, Chile",
    "area": "Chile",
-   "lat": -18.945,
-   "lon": -70.2869,
-   "depth": 78.805
+   "lat": -18.9405,
+   "lon": -70.2981,
+   "depth": 79.547
   },
   {
-   "time": 1795832705520,
+   "time": 1795833796510,
+   "mag": 4.3,
+   "place": "15 km W of Cabittaogan, Philippines",
+   "area": "Philippines",
+   "lat": 17.5817,
+   "lon": 120.2134,
+   "depth": 35
+  },
+  {
+   "time": 1795832705580,
    "mag": 5.2,
-   "place": "93 km W of San Antonio de los Cobres, Argentina",
+   "place": "83 km W of San Antonio de los Cobres, Argentina",
    "area": "Argentina",
-   "lat": -24.299,
-   "lon": -67.2363,
-   "depth": 174.617
+   "lat": -24.3077,
+   "lon": -67.1372,
+   "depth": 170.352
   },
   {
    "time": 1795829808989,
@@ -5525,12 +5795,12 @@
    "depth": 10
   },
   {
-   "time": 1795184175297,
-   "mag": 4.7,
-   "place": "91 km W of Illapel, Chile",
+   "time": 1795184174914,
+   "mag": 4.3,
+   "place": "94 km W of Illapel, Chile",
    "area": "Chile",
-   "lat": -31.7692,
-   "lon": -72.123,
+   "lat": -31.7602,
+   "lon": -72.1604,
    "depth": 10
   },
   {
@@ -8196,285 +8466,6 @@
    "lat": -8.2849,
    "lon": 116.9941,
    "depth": 10
-  },
-  {
-   "time": 1794507836367,
-   "mag": 4.3,
-   "place": "119 km SSE of Kūh Sefīd, Iran",
-   "area": "Iran",
-   "lat": 28.2465,
-   "lon": 57.1703,
-   "depth": 10
-  },
-  {
-   "time": 1794506477407,
-   "mag": 4.6,
-   "place": "175 km ESE of Hasaki, Japan",
-   "area": "Japan",
-   "lat": 35.0074,
-   "lon": 142.5445,
-   "depth": 10
-  },
-  {
-   "time": 1794497684495,
-   "mag": 4.1,
-   "place": "98 km SW of Puerto Madero, Mexico",
-   "area": "Mexico",
-   "lat": 14.2033,
-   "lon": -93.1628,
-   "depth": 10
-  },
-  {
-   "time": 1794495513521,
-   "mag": 4.5,
-   "place": "119 km ESE of Bitung, Indonesia",
-   "area": "Indonesia",
-   "lat": 1.1155,
-   "lon": 126.1566,
-   "depth": 50.434
-  },
-  {
-   "time": 1794493429076,
-   "mag": 4.3,
-   "place": "44 km SW of Burias, Philippines",
-   "area": "Philippines",
-   "lat": 5.4229,
-   "lon": 124.9806,
-   "depth": 22.427
-  },
-  {
-   "time": 1794490798697,
-   "mag": 4.4,
-   "place": "Rat Islands, Aleutian Islands, Alaska",
-   "area": "Alaska",
-   "lat": 51.3943,
-   "lon": 178.7996,
-   "depth": 35
-  },
-  {
-   "time": 1794490674108,
-   "mag": 4.3,
-   "place": "Bonin Islands, Japan region",
-   "area": "Japan",
-   "lat": 26.6533,
-   "lon": 140.4573,
-   "depth": 469
-  },
-  {
-   "time": 1794490038232,
-   "mag": 4.5,
-   "place": "2 km WNW of Hasaki, Japan",
-   "area": "Japan",
-   "lat": 35.7429,
-   "lon": 140.8035,
-   "depth": 42.488
-  },
-  {
-   "time": 1794484939406,
-   "mag": 4.3,
-   "place": "Fiji region",
-   "area": "Fiji",
-   "lat": -20.8748,
-   "lon": -178.4213,
-   "depth": 569.43
-  },
-  {
-   "time": 1794482189144,
-   "mag": 4.7,
-   "place": "82 km NE of Ruteng, Indonesia",
-   "area": "Indonesia",
-   "lat": -8.0306,
-   "lon": 120.9355,
-   "depth": 10
-  },
-  {
-   "time": 1794472119562,
-   "mag": 4.5,
-   "place": "119 km ESE of Bitung, Indonesia",
-   "area": "Indonesia",
-   "lat": 0.8709,
-   "lon": 126.0362,
-   "depth": 45.889
-  },
-  {
-   "time": 1794472000018,
-   "mag": 4.1,
-   "place": "219 km WSW of Port McNeill, Canada",
-   "area": "Canada",
-   "lat": 50.1892,
-   "lon": -130.1063,
-   "depth": 10
-  },
-  {
-   "time": 1794471448248,
-   "mag": 4.5,
-   "place": "off the coast of Oregon",
-   "area": "off the coast of Oregon",
-   "lat": 44.448,
-   "lon": -129.63,
-   "depth": 10
-  },
-  {
-   "time": 1794466367178,
-   "mag": 4.1,
-   "place": "9 km WNW of Binubusan, Philippines",
-   "area": "Philippines",
-   "lat": 13.9868,
-   "lon": 120.5485,
-   "depth": 166.127
-  },
-  {
-   "time": 1794461926602,
-   "mag": 4.0,
-   "place": "121 km SE of Adak, Alaska",
-   "area": "Alaska",
-   "lat": 51.0953,
-   "lon": -175.4137,
-   "depth": 18.742
-  },
-  {
-   "time": 1794459995034,
-   "mag": 4.3,
-   "place": "275 km E of Levuka, Fiji",
-   "area": "Fiji",
-   "lat": -17.9916,
-   "lon": -178.0792,
-   "depth": 612.36
-  },
-  {
-   "time": 1794456451610,
-   "mag": 4.9,
-   "place": "159 km ENE of Noda, Japan",
-   "area": "Japan",
-   "lat": 40.4135,
-   "lon": 143.6541,
-   "depth": 29.307
-  },
-  {
-   "time": 1794456262066,
-   "mag": 4.2,
-   "place": "106 km NE of Tatsugō, Japan",
-   "area": "Japan",
-   "lat": 29.0728,
-   "lon": 130.4267,
-   "depth": 38.84
-  },
-  {
-   "time": 1794455153154,
-   "mag": 5.4,
-   "place": "South Sandwich Islands region",
-   "area": "South Sandwich Islands",
-   "lat": -59.0022,
-   "lon": -25.8019,
-   "depth": 89.956
-  },
-  {
-   "time": 1794454731946,
-   "mag": 4.2,
-   "place": "72 km S of Kokopo, Papua New Guinea",
-   "area": "Papua New Guinea",
-   "lat": -4.9991,
-   "lon": 152.3353,
-   "depth": 50.418
-  },
-  {
-   "time": 1794446324938,
-   "mag": 4.8,
-   "place": "29 km SE of Severo-Kuril’sk, Russia",
-   "area": "Russia",
-   "lat": 50.5195,
-   "lon": 156.4618,
-   "depth": 76.303
-  },
-  {
-   "time": 1794443284174,
-   "mag": 4.3,
-   "place": "Fiji region",
-   "area": "Fiji",
-   "lat": -18.3751,
-   "lon": -177.0578,
-   "depth": 533.678
-  },
-  {
-   "time": 1794441646476,
-   "mag": 4.4,
-   "place": "83 km SE of Akutan, Alaska",
-   "area": "Alaska",
-   "lat": 53.6536,
-   "lon": -164.8065,
-   "depth": 46.996
-  },
-  {
-   "time": 1794441581092,
-   "mag": 4.2,
-   "place": "90 km SE of Akutan, Alaska",
-   "area": "Alaska",
-   "lat": 53.6181,
-   "lon": -164.716,
-   "depth": 39.664
-  },
-  {
-   "time": 1794438022438,
-   "mag": 4.6,
-   "place": "81 km NW of Mangan, India",
-   "area": "India",
-   "lat": 27.9579,
-   "lon": 87.8629,
-   "depth": 10
-  },
-  {
-   "time": 1794434621917,
-   "mag": 4.9,
-   "place": "93 km E of Georgetown, Saint Helena",
-   "area": "Saint Helena",
-   "lat": -7.97,
-   "lon": -13.568,
-   "depth": 10
-  },
-  {
-   "time": 1794431722356,
-   "mag": 4.4,
-   "place": "105 km SW of Brisas Barra de Suchiate, Mexico",
-   "area": "Mexico",
-   "lat": 13.8687,
-   "lon": -92.9179,
-   "depth": 10
-  },
-  {
-   "time": 1794429904473,
-   "mag": 4.5,
-   "place": "42 km SSE of Camiña, Chile",
-   "area": "Chile",
-   "lat": -19.6717,
-   "lon": -69.2748,
-   "depth": 112.495
-  },
-  {
-   "time": 1794429780975,
-   "mag": 4.1,
-   "place": "38 km SSW of Lata, Solomon Islands",
-   "area": "Solomon Islands",
-   "lat": -11.0287,
-   "lon": 165.6326,
-   "depth": 58.558
-  },
-  {
-   "time": 1794429502110,
-   "mag": 4.4,
-   "place": "269 km W of Houma, Tonga",
-   "area": "Tonga",
-   "lat": -21.3684,
-   "lon": -177.8932,
-   "depth": 387.122
-  },
-  {
-   "time": 1794426621205,
-   "mag": 4.5,
-   "place": "south of the Fiji Islands",
-   "area": "south of the Fiji Islands",
-   "lat": -23.4674,
-   "lon": -179.6442,
-   "depth": 527.611
   }
  ]
 }
