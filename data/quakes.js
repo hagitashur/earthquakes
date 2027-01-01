@@ -1,16 +1,16 @@
 window.QUAKES_DATA = {
  "meta": {
-  "fetched_at_utc": "2026-12-31T11:13:20+00:00",
-  "range_start_utc": "2026-12-01T11:13:20+00:00",
-  "range_end_utc": "2026-12-31T11:13:20+00:00",
+  "fetched_at_utc": "2027-01-01T11:21:02+00:00",
+  "range_start_utc": "2026-12-02T11:21:02+00:00",
+  "range_end_utc": "2027-01-01T11:21:02+00:00",
   "min_magnitude": 4.0,
   "source_is_local_test_file": false
  },
  "summary": {
-  "total_4_and_above": 784,
+  "total_4_and_above": 750,
   "buckets": {
-   "4.0-4.9": 639,
-   "5.0-5.9": 140,
+   "4.0-4.9": 609,
+   "5.0-5.9": 136,
    "6.0-6.9": 4,
    "7.0 ומעלה": 1
   },
@@ -25,6 +25,87 @@ window.QUAKES_DATA = {
   }
  },
  "events": [
+  {
+   "time": 1798791712777,
+   "mag": 4.6,
+   "place": "257 km WNW of Houma, Tonga",
+   "area": "Tonga",
+   "lat": -20.3165,
+   "lon": -177.6007,
+   "depth": 483.218
+  },
+  {
+   "time": 1798791111017,
+   "mag": 4.4,
+   "place": "31 km SW of Methóni, Greece",
+   "area": "Greece",
+   "lat": 36.6488,
+   "lon": 21.4193,
+   "depth": 10
+  },
+  {
+   "time": 1798790221222,
+   "mag": 4.5,
+   "place": "297 km ESE of Katobu, Indonesia",
+   "area": "Indonesia",
+   "lat": -5.5896,
+   "lon": 125.3039,
+   "depth": 9.654
+  },
+  {
+   "time": 1798786455215,
+   "mag": 5.0,
+   "place": "southeast of the Loyalty Islands",
+   "area": "southeast of the Loyalty Islands",
+   "lat": -22.9587,
+   "lon": 172.7618,
+   "depth": 10
+  },
+  {
+   "time": 1798785889406,
+   "mag": 5.1,
+   "place": "Macquarie Island region",
+   "area": "Macquarie Island",
+   "lat": -57.3748,
+   "lon": 157.412,
+   "depth": 10
+  },
+  {
+   "time": 1798760913061,
+   "mag": 4.3,
+   "place": "48 km SE of Kastrí, Greece",
+   "area": "Greece",
+   "lat": 34.5871,
+   "lon": 24.5221,
+   "depth": 10
+  },
+  {
+   "time": 1798757262370,
+   "mag": 4.8,
+   "place": "92 km SSE of Lakatoro, Vanuatu",
+   "area": "Vanuatu",
+   "lat": -16.8127,
+   "lon": 167.8677,
+   "depth": 72.812
+  },
+  {
+   "time": 1798722165928,
+   "mag": 4.7,
+   "place": "73 km SW of Lixoúri, Greece",
+   "area": "Greece",
+   "lat": 37.7929,
+   "lon": 19.781,
+   "depth": 10
+  },
+  {
+   "time": 1798717024620,
+   "mag": 5.1,
+   "place": "248 km ESE of Biak, Indonesia",
+   "area": "Indonesia",
+   "lat": -2.1748,
+   "lon": 138.0829,
+   "depth": 25.572
+  },
   {
    "time": 1798703262677,
    "mag": 4.3,
@@ -1628,13 +1709,13 @@ window.QUAKES_DATA = {
    "depth": 10
   },
   {
-   "time": 1797957155699,
+   "time": 1797957155302,
    "mag": 4.8,
-   "place": "2 km WNW of Agrón, Spain",
+   "place": "4 km WNW of Agrón, Spain",
    "area": "Spain",
-   "lat": 37.0406,
-   "lon": -3.8537,
-   "depth": 7.412
+   "lat": 37.0457,
+   "lon": -3.8723,
+   "depth": 4.622
   },
   {
    "time": 1797951629682,
@@ -3617,6 +3698,15 @@ window.QUAKES_DATA = {
    "depth": 10
   },
   {
+   "time": 1797131398951,
+   "mag": 4.1,
+   "place": "86 km WNW of Panguna, Papua New Guinea",
+   "area": "Papua New Guinea",
+   "lat": -6.0868,
+   "lon": 154.7412,
+   "depth": 173.33
+  },
+  {
    "time": 1797126715884,
    "mag": 4.9,
    "place": "28 km SSW of Mendi, Papua New Guinea",
@@ -3633,6 +3723,15 @@ window.QUAKES_DATA = {
    "lat": -30.6033,
    "lon": -71.844,
    "depth": 24.368
+  },
+  {
+   "time": 1797124849007,
+   "mag": 4.5,
+   "place": "75 km W of Campo Pesquero el Colorado, Mexico",
+   "area": "Mexico",
+   "lat": 25.689,
+   "lon": -110.0598,
+   "depth": 10
   },
   {
    "time": 1797124554844,
@@ -3914,21 +4013,21 @@ window.QUAKES_DATA = {
    "depth": 35
   },
   {
-   "time": 1797040997396,
+   "time": 1797040997254,
    "mag": 4.3,
    "place": "96 km WSW of San Antonio de los Cobres, Argentina",
    "area": "Argentina",
-   "lat": -24.477,
-   "lon": -67.2237,
-   "depth": 184.734
+   "lat": -24.4093,
+   "lon": -67.25,
+   "depth": 184.14
   },
   {
-   "time": 1797038431651,
-   "mag": 5.0,
-   "place": "178 km NW of Tobelo, Indonesia",
+   "time": 1797038431616,
+   "mag": 4.9,
+   "place": "176 km NW of Tobelo, Indonesia",
    "area": "Indonesia",
-   "lat": 2.7403,
-   "lon": 126.7571,
+   "lat": 2.7167,
+   "lon": 126.7662,
    "depth": 35
   },
   {
@@ -4013,30 +4112,30 @@ window.QUAKES_DATA = {
    "depth": 35
   },
   {
-   "time": 1797006295582,
+   "time": 1797006295589,
    "mag": 4.9,
-   "place": "120 km SSE of Sarangani, Philippines",
+   "place": "119 km SSE of Sarangani, Philippines",
    "area": "Philippines",
-   "lat": 4.3731,
-   "lon": 125.8271,
-   "depth": 88.826
+   "lat": 4.3788,
+   "lon": 125.7956,
+   "depth": 89.025
   },
   {
-   "time": 1797004409259,
+   "time": 1797004411139,
    "mag": 5.0,
-   "place": "104 km E of Tomioka, Japan",
+   "place": "103 km E of Tomioka, Japan",
    "area": "Japan",
-   "lat": 37.2411,
-   "lon": 142.1856,
-   "depth": 29.626
+   "lat": 37.3512,
+   "lon": 142.1886,
+   "depth": 41.74
   },
   {
-   "time": 1797002008637,
+   "time": 1797002008699,
    "mag": 4.2,
-   "place": "116 km SSE of Palekastro, Greece",
+   "place": "114 km SSE of Palekastro, Greece",
    "area": "Greece",
-   "lat": 34.169,
-   "lon": 26.5086,
+   "lat": 34.1887,
+   "lon": 26.5054,
    "depth": 10
   },
   {
@@ -4391,12 +4490,12 @@ window.QUAKES_DATA = {
    "depth": 69.076
   },
   {
-   "time": 1796861843110,
+   "time": 1796861842927,
    "mag": 4.5,
-   "place": "12 km SE of Kíssamos, Greece",
+   "place": "14 km SSE of Kíssamos, Greece",
    "area": "Greece",
-   "lat": 35.4048,
-   "lon": 23.7425,
+   "lat": 35.3825,
+   "lon": 23.7409,
    "depth": 10
   },
   {
@@ -4427,12 +4526,12 @@ window.QUAKES_DATA = {
    "depth": 50.998
   },
   {
-   "time": 1796855315741,
+   "time": 1796855315535,
    "mag": 4.5,
-   "place": "59 km W of Pizarro, Colombia",
+   "place": "63 km W of Pizarro, Colombia",
    "area": "Colombia",
-   "lat": 4.9871,
-   "lon": -77.8978,
+   "lat": 4.9526,
+   "lon": -77.9392,
    "depth": 10
   },
   {
@@ -4526,67 +4625,67 @@ window.QUAKES_DATA = {
    "depth": 501.56
   },
   {
-   "time": 1796817792739,
+   "time": 1796817793503,
    "mag": 4.5,
-   "place": "133 km SW of Bandar Lampung, Indonesia",
+   "place": "132 km SW of Bandar Lampung, Indonesia",
    "area": "Indonesia",
-   "lat": -6.3793,
-   "lon": 104.5226,
-   "depth": 38.138
+   "lat": -6.4195,
+   "lon": 104.5855,
+   "depth": 49.924
   },
   {
-   "time": 1796814611067,
-   "mag": 4.5,
-   "place": "121 km ENE of Murghob, Tajikistan",
+   "time": 1796814611012,
+   "mag": 4.4,
+   "place": "115 km E of Murghob, Tajikistan",
    "area": "Tajikistan",
-   "lat": 38.4422,
-   "lon": 75.3141,
-   "depth": 144.987
+   "lat": 38.3725,
+   "lon": 75.2658,
+   "depth": 146.69
   },
   {
-   "time": 1796814512871,
+   "time": 1796814512886,
    "mag": 4.2,
-   "place": "30 km SW of Carahue, Chile",
+   "place": "29 km SW of Carahue, Chile",
    "area": "Chile",
-   "lat": -38.9263,
-   "lon": -73.3709,
-   "depth": 45.295
+   "lat": -38.9318,
+   "lon": -73.3532,
+   "depth": 45.472
   },
   {
-   "time": 1796814438213,
-   "mag": 5.3,
-   "place": "268 km SSE of Tabiauan, Philippines",
+   "time": 1796814438587,
+   "mag": 5.0,
+   "place": "269 km SSE of Tabiauan, Philippines",
    "area": "Philippines",
-   "lat": 3.8238,
-   "lon": 122.9091,
-   "depth": 544.101
+   "lat": 3.8194,
+   "lon": 122.9115,
+   "depth": 550.668
   },
   {
-   "time": 1796810095331,
+   "time": 1796810096394,
    "mag": 4.6,
-   "place": "154 km WSW of Tual, Indonesia",
+   "place": "161 km WSW of Tual, Indonesia",
    "area": "Indonesia",
-   "lat": -6.0713,
-   "lon": 131.4254,
-   "depth": 35
+   "lat": -6.095,
+   "lon": 131.3731,
+   "depth": 44.794
   },
   {
-   "time": 1796808224161,
+   "time": 1796808224245,
    "mag": 4.4,
    "place": "35 km N of Kyzyl-Khaya, Russia",
    "area": "Russia",
-   "lat": 50.3729,
-   "lon": 89.8579,
+   "lat": 50.3718,
+   "lon": 89.8458,
    "depth": 10
   },
   {
-   "time": 1796807334566,
+   "time": 1796807337986,
    "mag": 5.1,
-   "place": "25 km SSW of Lae, Papua New Guinea",
+   "place": "29 km S of Lae, Papua New Guinea",
    "area": "Papua New Guinea",
-   "lat": -6.9292,
-   "lon": 146.9016,
-   "depth": 24.326
+   "lat": -6.9923,
+   "lon": 146.9681,
+   "depth": 54.395
   },
   {
    "time": 1796800106221,
@@ -4605,6 +4704,15 @@ window.QUAKES_DATA = {
    "lat": 13.2378,
    "lon": -90.2308,
    "depth": 41.906
+  },
+  {
+   "time": 1796793001387,
+   "mag": 4.3,
+   "place": "68 km W of El Aguilar, Argentina",
+   "area": "Argentina",
+   "lat": -23.1798,
+   "lon": -66.3436,
+   "depth": 220.069
   },
   {
    "time": 1796791295911,
@@ -4652,12 +4760,12 @@ window.QUAKES_DATA = {
    "depth": 10
   },
   {
-   "time": 1796768030559,
+   "time": 1796768030552,
    "mag": 5.1,
    "place": "272 km SE of Attu Station, Alaska",
    "area": "Alaska",
-   "lat": 51.4697,
-   "lon": 176.4836,
+   "lat": 51.4749,
+   "lon": 176.48,
    "depth": 10
   },
   {
@@ -4715,13 +4823,58 @@ window.QUAKES_DATA = {
    "depth": 10
   },
   {
-   "time": 1796738811794,
+   "time": 1796747814239,
+   "mag": 4.3,
+   "place": "South Sandwich Islands region",
+   "area": "South Sandwich Islands",
+   "lat": -57.3341,
+   "lon": -25.3149,
+   "depth": 82.789
+  },
+  {
+   "time": 1796742823135,
+   "mag": 4.0,
+   "place": "212 km SW of Sarangani, Philippines",
+   "area": "Philippines",
+   "lat": 4.1257,
+   "lon": 124.0313,
+   "depth": 10
+  },
+  {
+   "time": 1796738979791,
+   "mag": 4.0,
+   "place": "141 km E of Tatsugō, Japan",
+   "area": "Japan",
+   "lat": 28.285,
+   "lon": 131.0341,
+   "depth": 10
+  },
+  {
+   "time": 1796738810413,
    "mag": 4.5,
-   "place": "148 km S of Severo-Kuril’sk, Russia",
+   "place": "142 km S of Severo-Kuril’sk, Russia",
    "area": "Russia",
-   "lat": 49.342,
-   "lon": 155.95,
-   "depth": 51.084
+   "lat": 49.3957,
+   "lon": 155.9493,
+   "depth": 35.589
+  },
+  {
+   "time": 1796736371728,
+   "mag": 4.1,
+   "place": "9 km SW of Belisario Domínguez, Mexico",
+   "area": "Mexico",
+   "lat": 15.2315,
+   "lon": -92.4316,
+   "depth": 106.464
+  },
+  {
+   "time": 1796735132738,
+   "mag": 4.0,
+   "place": "north of Svalbard",
+   "area": "north of Svalbard",
+   "lat": 84.8085,
+   "lon": 4.5227,
+   "depth": 10
   },
   {
    "time": 1796732550835,
@@ -5525,53 +5678,80 @@ window.QUAKES_DATA = {
    "depth": 161.632
   },
   {
-   "time": 1796489343935,
+   "time": 1796489344530,
    "mag": 4.1,
-   "place": "184 km ESE of Labasa, Fiji",
+   "place": "178 km ESE of Labasa, Fiji",
    "area": "Fiji",
-   "lat": -17.0312,
-   "lon": -179.0199,
-   "depth": 572.232
+   "lat": -17.0746,
+   "lon": -179.0974,
+   "depth": 579.268
   },
   {
-   "time": 1796485513519,
-   "mag": 4.5,
-   "place": "83 km SSE of Mil’kovo, Russia",
+   "time": 1796485512829,
+   "mag": 4.4,
+   "place": "79 km SSE of Mil’kovo, Russia",
    "area": "Russia",
-   "lat": 54.0502,
-   "lon": 159.2687,
-   "depth": 132.254
+   "lat": 54.0701,
+   "lon": 159.2165,
+   "depth": 125.284
   },
   {
-   "time": 1796481475188,
-   "mag": 4.1,
-   "place": "281 km ESE of Attu Station, Alaska",
+   "time": 1796481474784,
+   "mag": 4.0,
+   "place": "278 km ESE of Attu Station, Alaska",
    "area": "Alaska",
-   "lat": 51.6954,
-   "lon": 176.8655,
+   "lat": 51.7159,
+   "lon": 176.8237,
    "depth": 10
   },
   {
-   "time": 1796478959572,
-   "mag": 4.9,
-   "place": "96 km SE of Ozernovskiy, Russia",
-   "area": "Russia",
-   "lat": 50.957,
-   "lon": 157.5846,
-   "depth": 56.238
+   "time": 1796481074077,
+   "mag": 4.2,
+   "place": "119 km SSE of Sarangani, Philippines",
+   "area": "Philippines",
+   "lat": 4.4656,
+   "lon": 125.9964,
+   "depth": 166.605
   },
   {
-   "time": 1796475982298,
+   "time": 1796480855540,
+   "mag": 4.0,
+   "place": "60 km WSW of Panguna, Papua New Guinea",
+   "area": "Papua New Guinea",
+   "lat": -6.4893,
+   "lon": 154.9685,
+   "depth": 148.106
+  },
+  {
+   "time": 1796478962786,
+   "mag": 4.9,
+   "place": "97 km ESE of Ozernovskiy, Russia",
+   "area": "Russia",
+   "lat": 51.0239,
+   "lon": 157.6729,
+   "depth": 82.292
+  },
+  {
+   "time": 1796476492897,
+   "mag": 4.2,
+   "place": "Fiji region",
+   "area": "Fiji",
+   "lat": -18.6823,
+   "lon": -177.8607,
+   "depth": 555.643
+  },
+  {
+   "time": 1796475982340,
    "mag": 4.8,
-   "place": "237 km SSE of Sarangani, Philippines",
+   "place": "235 km SSE of Sarangani, Philippines",
    "area": "Philippines",
-   "lat": 3.4155,
-   "lon": 126.2691,
+   "lat": 3.4447,
+   "lon": 126.3051,
    "depth": 10
   },
   {
    "time": 1796474815685,
-   "mag": 4.6,
+   "mag": 4.2,
    "place": "55 km NNE of Tocopilla, Chile",
    "area": "Chile",
    "lat": -21.6024,
@@ -5588,13 +5768,13 @@ window.QUAKES_DATA = {
    "depth": 10
   },
   {
-   "time": 1796467251060,
+   "time": 1796467251435,
    "mag": 4.7,
-   "place": "35 km SSE of San Mateo del Mar, Mexico",
+   "place": "38 km SSE of San Mateo del Mar, Mexico",
    "area": "Mexico",
-   "lat": 15.8995,
-   "lon": -94.8877,
-   "depth": 50.527
+   "lat": 15.9174,
+   "lon": -94.7967,
+   "depth": 53.318
   },
   {
    "time": 1796466220873,
@@ -6209,13 +6389,13 @@ window.QUAKES_DATA = {
    "depth": 10
   },
   {
-   "time": 1796298408339,
+   "time": 1796298407594,
    "mag": 4.1,
-   "place": "265 km WSW of Adak, Alaska",
+   "place": "269 km WSW of Adak, Alaska",
    "area": "Alaska",
-   "lat": 51.06,
-   "lon": 179.771,
-   "depth": 2.4
+   "lat": 51.0283,
+   "lon": 179.727,
+   "depth": 10
   },
   {
    "time": 1796297528469,
@@ -6225,6 +6405,15 @@ window.QUAKES_DATA = {
    "lat": -8.3034,
    "lon": 121.4295,
    "depth": 10
+  },
+  {
+   "time": 1796296660252,
+   "mag": 4.1,
+   "place": "256 km WSW of Adak, Alaska",
+   "area": "Alaska",
+   "lat": 51.1362,
+   "lon": 179.8699,
+   "depth": 20.533
   },
   {
    "time": 1796295586712,
@@ -6585,501 +6774,6 @@ window.QUAKES_DATA = {
    "lat": -0.6022,
    "lon": 99.9207,
    "depth": 89.57
-  },
-  {
-   "time": 1796209650971,
-   "mag": 5.2,
-   "place": "42 km SE of Severo-Kuril’sk, Russia",
-   "area": "Russia",
-   "lat": 50.3692,
-   "lon": 156.491,
-   "depth": 76.608
-  },
-  {
-   "time": 1796208910840,
-   "mag": 4.1,
-   "place": "17 km WNW of Teshio, Japan",
-   "area": "Japan",
-   "lat": 44.9641,
-   "lon": 141.5482,
-   "depth": 293.008
-  },
-  {
-   "time": 1796207601813,
-   "mag": 4.5,
-   "place": "81 km NW of Ternate, Indonesia",
-   "area": "Indonesia",
-   "lat": 1.2677,
-   "lon": 126.8274,
-   "depth": 81.644
-  },
-  {
-   "time": 1796207579388,
-   "mag": 4.2,
-   "place": "273 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.6744,
-   "lon": 176.7117,
-   "depth": 10
-  },
-  {
-   "time": 1796207425724,
-   "mag": 4.5,
-   "place": "75 km ESE of Kitaibaraki, Japan",
-   "area": "Japan",
-   "lat": 36.6555,
-   "lon": 141.5828,
-   "depth": 35
-  },
-  {
-   "time": 1796206811374,
-   "mag": 4.3,
-   "place": "south of the Kermadec Islands",
-   "area": "south of the Kermadec Islands",
-   "lat": -33.8162,
-   "lon": -179.4808,
-   "depth": 62.606
-  },
-  {
-   "time": 1796206364687,
-   "mag": 4.5,
-   "place": "southeast of the Loyalty Islands",
-   "area": "southeast of the Loyalty Islands",
-   "lat": -22.9614,
-   "lon": 171.4355,
-   "depth": 10
-  },
-  {
-   "time": 1796205702932,
-   "mag": 5.0,
-   "place": "229 km E of Kuril’sk, Russia",
-   "area": "Russia",
-   "lat": 45.4046,
-   "lon": 150.7901,
-   "depth": 43.124
-  },
-  {
-   "time": 1796204854191,
-   "mag": 4.1,
-   "place": "150 km NE of Palu, Indonesia",
-   "area": "Indonesia",
-   "lat": 0.2223,
-   "lon": 120.6289,
-   "depth": 78.655
-  },
-  {
-   "time": 1796201304262,
-   "mag": 4.4,
-   "place": "38 km SE of Īlām, Iran",
-   "area": "Iran",
-   "lat": 33.3753,
-   "lon": 46.6928,
-   "depth": 10
-  },
-  {
-   "time": 1796200450919,
-   "mag": 4.1,
-   "place": "267 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.7469,
-   "lon": 176.6669,
-   "depth": 10
-  },
-  {
-   "time": 1796198687407,
-   "mag": 4.2,
-   "place": "284 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.6172,
-   "lon": 176.8319,
-   "depth": 10
-  },
-  {
-   "time": 1796194911289,
-   "mag": 4.6,
-   "place": "53 km NNW of Isangel, Vanuatu",
-   "area": "Vanuatu",
-   "lat": -19.132,
-   "lon": 169.01,
-   "depth": 147.31
-  },
-  {
-   "time": 1796193837497,
-   "mag": 4.5,
-   "place": "271 km WSW of Adak, Alaska",
-   "area": "Alaska",
-   "lat": 50.9596,
-   "lon": 179.7521,
-   "depth": 10
-  },
-  {
-   "time": 1796192916588,
-   "mag": 5.1,
-   "place": "264 km WSW of Adak, Alaska",
-   "area": "Alaska",
-   "lat": 51.0529,
-   "lon": 179.7907,
-   "depth": 10
-  },
-  {
-   "time": 1796191361759,
-   "mag": 5.2,
-   "place": "66 km N of Isangel, Vanuatu",
-   "area": "Vanuatu",
-   "lat": -18.9434,
-   "lon": 169.3666,
-   "depth": 237.999
-  },
-  {
-   "time": 1796188155116,
-   "mag": 4.8,
-   "place": "9 km NW of Point MacKenzie, Alaska",
-   "area": "Alaska",
-   "lat": 61.414,
-   "lon": -150.122,
-   "depth": 38.1
-  },
-  {
-   "time": 1796187359994,
-   "mag": 4.3,
-   "place": "43 km WNW of Khuzdar, Pakistan",
-   "area": "Pakistan",
-   "lat": 27.9,
-   "lon": 66.1767,
-   "depth": 10
-  },
-  {
-   "time": 1796186406661,
-   "mag": 4.4,
-   "place": "143 km NE of Bitung, Indonesia",
-   "area": "Indonesia",
-   "lat": 2.4209,
-   "lon": 125.9737,
-   "depth": 10
-  },
-  {
-   "time": 1796185938297,
-   "mag": 4.4,
-   "place": "45 km SSE of Yilan, Taiwan",
-   "area": "Taiwan",
-   "lat": 24.4111,
-   "lon": 121.9951,
-   "depth": 10
-  },
-  {
-   "time": 1796184644941,
-   "mag": 4.8,
-   "place": "176 km S of Severo-Kuril’sk, Russia",
-   "area": "Russia",
-   "lat": 49.0939,
-   "lon": 156.3261,
-   "depth": 23.238
-  },
-  {
-   "time": 1796181535795,
-   "mag": 4.0,
-   "place": "39 km N of Atka, Alaska",
-   "area": "Alaska",
-   "lat": 52.5525,
-   "lon": -174.25,
-   "depth": 205.126
-  },
-  {
-   "time": 1796181528944,
-   "mag": 4.6,
-   "place": "54 km WNW of Kirakira, Solomon Islands",
-   "area": "Solomon Islands",
-   "lat": -10.3277,
-   "lon": 161.4386,
-   "depth": 81.476
-  },
-  {
-   "time": 1796180311686,
-   "mag": 4.7,
-   "place": "153 km E of Kuril’sk, Russia",
-   "area": "Russia",
-   "lat": 45.354,
-   "lon": 149.8306,
-   "depth": 81.174
-  },
-  {
-   "time": 1796180245806,
-   "mag": 5.2,
-   "place": "33 km WSW of Nanwalek, Alaska",
-   "area": "Alaska",
-   "lat": 59.243,
-   "lon": -152.47,
-   "depth": 69.7
-  },
-  {
-   "time": 1796177726080,
-   "mag": 4.5,
-   "place": "277 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.6307,
-   "lon": 176.7321,
-   "depth": 10
-  },
-  {
-   "time": 1796177605107,
-   "mag": 4.3,
-   "place": "272 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.6366,
-   "lon": 176.6584,
-   "depth": 8.458
-  },
-  {
-   "time": 1796173582940,
-   "mag": 4.7,
-   "place": "19 km SSW of Hihifo, Tonga",
-   "area": "Tonga",
-   "lat": -16.1235,
-   "lon": -173.849,
-   "depth": 104.187
-  },
-  {
-   "time": 1796171079634,
-   "mag": 4.7,
-   "place": "20 km WNW of Tyrma, Russia",
-   "area": "Russia",
-   "lat": 50.0987,
-   "lon": 131.8767,
-   "depth": 10
-  },
-  {
-   "time": 1796171059914,
-   "mag": 4.4,
-   "place": "119 km WSW of Panguna, Papua New Guinea",
-   "area": "Papua New Guinea",
-   "lat": -6.6794,
-   "lon": 154.4694,
-   "depth": 10
-  },
-  {
-   "time": 1796170568985,
-   "mag": 4.0,
-   "place": "44 km NE of Mohr, Iran",
-   "area": "Iran",
-   "lat": 27.8847,
-   "lon": 53.1418,
-   "depth": 10
-  },
-  {
-   "time": 1796169501204,
-   "mag": 4.2,
-   "place": "Fiji region",
-   "area": "Fiji",
-   "lat": -19.0155,
-   "lon": -177.4194,
-   "depth": 584.266
-  },
-  {
-   "time": 1796167169584,
-   "mag": 4.1,
-   "place": "276 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.7366,
-   "lon": 176.8059,
-   "depth": 10
-  },
-  {
-   "time": 1796165809975,
-   "mag": 4.2,
-   "place": "259 km NE of Lospalos, Timor Leste",
-   "area": "Timor Leste",
-   "lat": -6.6585,
-   "lon": 128.4317,
-   "depth": 288.504
-  },
-  {
-   "time": 1796162680615,
-   "mag": 4.5,
-   "place": "179 km N of Hicks Bay, New Zealand",
-   "area": "New Zealand",
-   "lat": -35.9794,
-   "lon": 178.3405,
-   "depth": 10
-  },
-  {
-   "time": 1796162124563,
-   "mag": 4.8,
-   "place": "178 km N of Hicks Bay, New Zealand",
-   "area": "New Zealand",
-   "lat": -35.9954,
-   "lon": 178.3947,
-   "depth": 10
-  },
-  {
-   "time": 1796152994908,
-   "mag": 4.3,
-   "place": "146 km ESE of Gizo, Solomon Islands",
-   "area": "Solomon Islands",
-   "lat": -8.7516,
-   "lon": 158.0027,
-   "depth": 10
-  },
-  {
-   "time": 1796150743065,
-   "mag": 4.2,
-   "place": "76 km S of Adak, Alaska",
-   "area": "Alaska",
-   "lat": 51.1986,
-   "lon": -176.4348,
-   "depth": 10
-  },
-  {
-   "time": 1796148169725,
-   "mag": 4.5,
-   "place": "151 km N of Hihifo, Tonga",
-   "area": "Tonga",
-   "lat": -14.6127,
-   "lon": -174.0589,
-   "depth": 10
-  },
-  {
-   "time": 1796147923840,
-   "mag": 4.2,
-   "place": "9 km ENE of Guaymate, Dominican Republic",
-   "area": "Dominican Republic",
-   "lat": 18.6065,
-   "lon": -68.8956,
-   "depth": 124
-  },
-  {
-   "time": 1796142412335,
-   "mag": 4.5,
-   "place": "26 km SE of Ikungi, Tanzania",
-   "area": "Tanzania",
-   "lat": -5.3238,
-   "lon": 34.9178,
-   "depth": 10
-  },
-  {
-   "time": 1796141695925,
-   "mag": 4.3,
-   "place": "170 km E of Sulangan, Philippines",
-   "area": "Philippines",
-   "lat": 10.849,
-   "lon": 127.3839,
-   "depth": 15.62
-  },
-  {
-   "time": 1796140782510,
-   "mag": 5.0,
-   "place": "Rat Islands, Aleutian Islands, Alaska",
-   "area": "Alaska",
-   "lat": 52.0219,
-   "lon": 177.4764,
-   "depth": 14.937
-  },
-  {
-   "time": 1796140208473,
-   "mag": 4.0,
-   "place": "294 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.5905,
-   "lon": 176.9843,
-   "depth": 10
-  },
-  {
-   "time": 1796138835696,
-   "mag": 4.5,
-   "place": "20 km SSE of Bagadó, Colombia",
-   "area": "Colombia",
-   "lat": 5.2274,
-   "lon": -76.3758,
-   "depth": 99.335
-  },
-  {
-   "time": 1796136619077,
-   "mag": 4.6,
-   "place": "6 km ENE of Tinogboc, Philippines",
-   "area": "Philippines",
-   "lat": 12.0343,
-   "lon": 121.4656,
-   "depth": 10
-  },
-  {
-   "time": 1796136273120,
-   "mag": 4.1,
-   "place": "270 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.6307,
-   "lon": 176.6146,
-   "depth": 24.203
-  },
-  {
-   "time": 1796133891438,
-   "mag": 4.2,
-   "place": "252 km ESE of Saipan, Northern Mariana Islands",
-   "area": "Northern Mariana Islands",
-   "lat": 14.2053,
-   "lon": 147.8604,
-   "depth": 10
-  },
-  {
-   "time": 1796132527221,
-   "mag": 4.3,
-   "place": "179 km NNW of Pagudpud, Philippines",
-   "area": "Philippines",
-   "lat": 20.0703,
-   "lon": 120.158,
-   "depth": 10
-  },
-  {
-   "time": 1796131170289,
-   "mag": 4.1,
-   "place": "262 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 52.0005,
-   "lon": 176.7932,
-   "depth": 7.169
-  },
-  {
-   "time": 1796129567316,
-   "mag": 4.6,
-   "place": "74 km S of Shikotan, Russia",
-   "area": "Russia",
-   "lat": 43.1348,
-   "lon": 146.8448,
-   "depth": 35
-  },
-  {
-   "time": 1796128808506,
-   "mag": 4.2,
-   "place": "290 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.5641,
-   "lon": 176.8966,
-   "depth": 10
-  },
-  {
-   "time": 1796127094564,
-   "mag": 4.8,
-   "place": "174 km W of Gorontalo, Indonesia",
-   "area": "Indonesia",
-   "lat": 0.2649,
-   "lon": 121.5223,
-   "depth": 156.297
-  },
-  {
-   "time": 1796125731103,
-   "mag": 4.3,
-   "place": "272 km ESE of Attu Station, Alaska",
-   "area": "Alaska",
-   "lat": 51.7335,
-   "lon": 176.7376,
-   "depth": 10
-  },
-  {
-   "time": 1796123649155,
-   "mag": 4.7,
-   "place": "northern Mid-Atlantic Ridge",
-   "area": "northern Mid-Atlantic Ridge",
-   "lat": 17.8167,
-   "lon": -46.6118,
-   "depth": 10
   }
  ]
 };
